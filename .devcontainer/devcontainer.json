@@ -1,0 +1,30 @@
+{
+  "name": "Make.io",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:18-bullseye",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "donjayamanne.githistory",
+        "eamodio.gitlens-insiders",
+        "esbenp.prettier-vscode",
+        "ms-azuretools.vscode-docker",
+        "ms-dotnettools.csharp",
+        "ms-vscode.cpptools",
+        "ms-vscode.powershell",
+        "ritwickdey.liveserver",
+        "streetsidesoftware.code-spell-checker-portuguese-brazilian"
+      ],
+      "settings": {
+        "workbench.colorTheme": "Default Light Modern",
+        "workbench.iconTheme": "material-theme-icons-light",
+        "editor.rulers": [
+          120
+        ],
+        "workbench.editor.tabSizing": "shrink",
+        "editor.cursorBlinking": "smooth",
+        "files.autoSave": "afterDelay",
+        "i18n.locale": "pt-BR, en, pt"
+      }
+    }
+  }
+}
